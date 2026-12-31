@@ -15,6 +15,27 @@ My work focuses on building production-ready applications, AI agents, voice auto
 - Interested in AI Engineering, SaaS & scalable system architecture.
 
 ---
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=devloper45&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devloper45&layout=compact&theme=github_dark&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devloper45&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## Let's Connect
+
+- **Email:** ibraheemyasin23@gmail.com
+- **LinkedIn:** [Ibraheem Yasin Gill](https://www.linkedin.com/in/ibraheem-yasin-gill-webdeveloper2001/)
+- **GitHub:** [@devloper45](https://github.com/devloper45)
+- **Portfolio:** [Ibraheem Yasin Gill](https://ibraheem-yasin-gill.amplify.app/)
+
+---
 
 ## Technical Skills
 
@@ -110,27 +131,7 @@ A healthcare platform designed to connect patients and healthcare professionals 
 
 ---
 
-## GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devloper45&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devloper45&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devloper45&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-## Let's Connect
-
-- **Email:** ibraheemyasin23@gmail.com
-- **LinkedIn:** [Ibraheem Yasin Gill](https://www.linkedin.com/in/ibraheem-yasin-gill-webdeveloper2001/)
-- **GitHub:** [@devloper45](https://github.com/devloper45)
-- **Portfolio:** [Ibraheem Yasin Gill](https://ibraheem-yasin-gill.amplify.app/)
-
----
 
 ## My Engineering Philosophy
 
