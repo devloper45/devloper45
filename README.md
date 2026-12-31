@@ -1,71 +1,139 @@
-## Hi there 👋
 
-# 💻 Software Engineer & Full Stack Web Developer
+# Hi there, I'm Ibraheem Yasin Gill
 
-Hi there! I'm a **Software Engineer** and **Full Stack Web Developer** with proficiency in cutting-edge technologies. I specialize in building robust, scalable, and user-friendly web applications. With expertise in both front-end and back-end development, I create solutions that deliver exceptional user experiences and meet business goals.
+### AI Engineer | Full Stack Software Engineer | AI Automation Builder
 
----
+I build scalable software products and AI-powered solutions, combining full-stack engineering, LLMs, and intelligent automation.
 
-## 🛠️ Skills & Expertise
+My work focuses on building production-ready applications, AI agents, voice automation systems, and backend architectures that solve real-world business problems.
 
-### Front-End Development
-- **Frameworks & Libraries:** React.js, Next.js, Redux, Tailwind CSS, TypeScript
-- **UI/UX Tools:** Flowbite, Ant Design, Material UI
-- **Responsive Design:** Mobile-first, Cross-browser compatibility, Tailwind, CSS-in-JS
-
-### Back-End Development
-- **Frameworks & Tools:** Node.js, Express.js, Django, Django REST Framework (DRF)
-- **Database Management:** MongoDB, MySQL,Postgres,Redis
-- **Authentication & Security:** JWT, OAuth, Socket.IO
-
-### Full Stack & Other Expertise
-- **Full-Stack Frameworks:** MERN (MongoDB, Express.js, React.js, Node.js) ,React & Django
-- **E-commerce Platforms:** Shopify (Liquid)
-- **Real-time Applications:** Chat Applications, WebSockets
-- **DevOps & Tools:** Docker, CI/CD Pipelines, Git, GitHub, RESTful APIs
+- Building AI Agents, Voice AI & LLM-powered applications.
+- Working with RAG, LangChain, LangGraph & Multi-Agent Systems.
+- Developing scalable applications using Python, Node.js, React & Next.js.
+- Exploring AWS, Docker, CI/CD & cloud infrastructure.
+- Building **VoxVira** — an AI voice agent platform.
+- Interested in AI Engineering, SaaS & scalable system architecture.
 
 ---
 
-## 🌟 Projects
+## Technical Skills
 
-### [**Skin Wellness Platform**](#)
-- **Description:** A health-tech application that analyzes skin conditions using AI and connects users with doctors or skincare products.
-- **Tech Stack:** React.js, Django, Tailwind CSS
-- **Features:** AI image analysis, doctor consultations, e-commerce integration.
+### AI & Generative AI
+- LLM Integration & Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- AI Agents & Multi-Agent Systems
+- Voice AI & Conversational AI
+- OpenAI & Groq APIs
+- Vector Databases & Semantic Search
 
-### [**Real-time Chat Application**](#)
-- **Description:** A modern chat application with real-time communication features.
-- **Tech Stack:** React.js, Socket.IO, Node.js
-- **Features:** User authentication, typing indicators, unread message counters, and multi-user chatrooms.
+### Backend Development
+- Python, Node.js, TypeScript
+- FastAPI, Django & Django REST Framework
+- Express.js & NestJS
+- REST APIs & WebSockets
+- Redis, Celery & Background Workers
+- Microservices & Multi-Tenant Architecture
 
-### [**Shopify Customizations**](#)
-- **Description:** Customized Shopify stores for e-commerce businesses using Liquid templates.
-- **Tech Stack:** Liquid, Shopify APIs, React.js
-- **Features:** Custom product pages, dynamic filtering, and SEO optimization.
+### Frontend Development
+- React.js & Next.js
+- TypeScript & JavaScript
+- Tailwind CSS
+- Redux
+- Responsive UI/UX Development
+
+### Databases & Storage
+- PostgreSQL
+- MongoDB
+- MySQL
+- Redis
+- Vector Databases
+- pgvector
+
+### Cloud & DevOps
+- AWS (EC2, S3, Amplify)
+- Docker & Docker Compose
+- Git & GitHub
+- CI/CD Pipelines
+- Linux
+- Cloud Deployment & Infrastructure
+
+### AI & Communication Infrastructure
+- LiveKit
+- Twilio
+- Socket.IO
+- WebRTC
+- CRM & Third-Party API Integrations
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical)
+### 1. VoxVira – AI Voice Agent Platform
+
+An AI-powered voice automation platform that enables businesses to automate inbound and outbound calls, customer support, and appointment scheduling.
+
+**Key Features:**
+- AI-powered voice calling agents.
+- Automated appointment booking.
+- Real-time conversational AI.
+- Multi-tenant architecture.
+- CRM and third-party integrations.
+- Background task processing and scalable infrastructure.
+
+**Tech Stack:** Python, FastAPI, LangGraph, LiveKit, Twilio, Redis, Celery, Docker, Next.js, AWS.
+
+### 2. Financial Assistant Bot
+
+An AI-powered financial assistant that allows users to interact with financial reports through natural language conversations.
+
+**Key Features:**
+- Retrieval-Augmented Generation (RAG).
+- Context-aware conversations.
+- Concurrent user sessions.
+- Conversation buffer memory.
+- GPT-powered financial document analysis.
+
+**Tech Stack:** Python, Django, GPT-4, RAG, LangChain.
+
+### 3. HealthConnect
+
+A healthcare platform designed to connect patients and healthcare professionals through a modern digital experience.
+
+**Key Features:**
+- Role-based access control.
+- Secure authentication.
+- Real-time communication.
+- Healthcare service management.
+
+**Tech Stack:** FastAPI, PostgreSQL, Redis, React, Next.js, Docker, AWS.
 
 ---
 
-## 📬 Let's Connect!
+## GitHub Statistics
 
-- **Email:** [ibraheemyasin23@gmail.com](mailto:ibraheemyasin23@gmail.com)
-- **Contact:**  [+923097922390]
-- **Portfolio:** [your-portfolio-link](#)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=devloper45&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devloper45&layout=compact&theme=github_dark&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devloper45&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## Let's Connect
+
+- **Email:** ibraheemyasin23@gmail.com
 - **LinkedIn:** [Ibraheem Yasin Gill](https://www.linkedin.com/in/ibraheem-yasin-gill-webdeveloper2001/)
-- **GitHub:** [github.com/devloper45](https://github.com/devloper45)
-- **Freelance Platforms:** [Upwork](#), [Fiverr](#)
+- **GitHub:** [@devloper45](https://github.com/devloper45)
+- **Portfolio:** [Ibraheem Yasin Gill](https://ibraheem-yasin-gill.amplify.app/)
 
 ---
 
-## 📅 Availability
-I’m currently open to freelance opportunities and full-time positions. Let’s collaborate to build amazing products!
+## My Engineering Philosophy
 
----
+> Building software is not just about writing code. It's about designing secure, scalable, cost-efficient systems that solve meaningful problems.
 
-> *“Building solutions that empower businesses and delight users is my passion.”*
-
+**Always learning. Always building. Always shipping.**
