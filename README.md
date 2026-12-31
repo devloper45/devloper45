@@ -34,6 +34,7 @@ My work focuses on building production-ready applications, AI agents, voice auto
 - **LinkedIn:** [Ibraheem Yasin Gill](https://www.linkedin.com/in/ibraheem-yasin-gill-webdeveloper2001/)
 - **GitHub:** [@devloper45](https://github.com/devloper45)
 - **Portfolio:** [Ibraheem Yasin Gill](https://ibraheem-yasin-gill.amplify.app/)
+- **Whatsapp:** +923097922390
 
 ---
 
